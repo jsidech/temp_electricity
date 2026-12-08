@@ -1,7 +1,11 @@
 import pandas as pd
-from read_elec_parquet import read_parquet_range
 import random
 import matplotlib.pyplot as plt
+
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd() / "src" / "reading_merging_cleaning"))
+from read_parquet import read_parquet_range
 
 df = read_parquet_range(
     2023, 1,
